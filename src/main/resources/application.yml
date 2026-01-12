@@ -1,0 +1,17 @@
+spring:
+  main:
+    web-application-type: none
+
+graylog:
+  fut:
+    bq:
+      trade:
+        field-type: [source, responseTime, message ]
+        type: elasticsearch
+        from: "050000"
+        to: "050000"
+      report:
+        field-type: [responseTime, message ]
+        type: elasticsearch
+        from: "050000"
+        to: "050000"
