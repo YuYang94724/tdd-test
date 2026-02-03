@@ -1,0 +1,17 @@
+### 測試獲取單一使用者資訊
+POST http://localhost:8080/single
+Content-Type: application/json
+
+{
+  "userId": "U12345",
+  "date": "20260203"
+}
+
+### 測試失敗情境（日期格式錯誤，應觸發你的 ExceptionFilter）
+POST http://localhost:8080/single
+Content-Type: application/json
+
+{
+  "userId": "U12345",
+  "date": "2026-02-03"
+}
