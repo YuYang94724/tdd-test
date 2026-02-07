@@ -1,7 +1,9 @@
 spring:
   main:
     web-application-type: servlet
-
+websocket:
+  url: ws://localhost:8080/websocket
+#  url: ws://localhost:8080/ws-server
 graylog:
   fut:
     bq:
